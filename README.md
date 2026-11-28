@@ -31,6 +31,26 @@ A browser extension and companion web app I built after getting tired of repeate
 
 ---
 
+### StudyPot
+**Student Collaboration Platform · CodePath WEB103 Final Project · Team Project**
+
+A full-stack web application designed to help university students find study partners, organize study sessions, and collaborate with peers. Students can browse sessions, create their own, join or leave groups, and discover opportunities to study together.
+
+Built around a student-first approach, StudyPot focuses on making academic collaboration more accessible through a university-specific experience.
+
+**My Contributions:**
+- Developed core study-session functionality across the React frontend and Express backend.
+- Built session creation and editing pages, including a custom calendar picker and time-selection experience.
+- Implemented backend validation for session end times and host-only editing and deletion permissions.
+- Contributed to the React UI/UX redesign and multi-campus theming experience with university-specific colors and branding.
+- Collaborated on GitHub issues, pull requests, and milestone documentation.
+
+**Tech:** React, React Router, JavaScript, Node.js, Express.js, PostgreSQL, REST APIs, Render
+
+🔗 [GitHub Repository](https://github.com/Team-S3V3N/web103_project_studypot)
+
+---
+
 ### PawPal AI
 **RAG-Based Pet Health Record Assistant · CodePath AI110**
 
